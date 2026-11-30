@@ -13143,6 +13143,471 @@
           "Agent": 9
         }
       }
+    },
+    {
+      "date": "2026-11-30",
+      "generated_at": "2026-11-30T09:52:08.448Z",
+      "projects": [
+        {
+          "id": "elementalsouls/Claude-BugHunter",
+          "name": "Claude-BugHunter",
+          "owner": "elementalsouls",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "ai_summary": "Claude-BugHunter 是一个面向 AI / Skills 场景的开源项目，使用 Python 开发。",
+          "language": "Python",
+          "stars": 29213,
+          "forks": 2980,
+          "stars_today": 1221,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills"
+          ],
+          "security_score": 95,
+          "security_details": {
+            "author_age_days": 2797,
+            "repo_age_days": 208,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 19,
+            "pr_count": 263,
+            "star_fork_ratio": 9.8
+          },
+          "trending_days": 11,
+          "first_seen": "2026-11-20T00:00:00.000Z"
+        },
+        {
+          "id": "obra/superpowers",
+          "name": "superpowers",
+          "owner": "obra",
+          "url": "https://github.com/obra/superpowers",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "ai_summary": "superpowers 是一个面向 Skills / Agent 场景的开源项目，使用 Shell 开发。",
+          "language": "Shell",
+          "stars": 330241,
+          "forks": 29428,
+          "stars_today": 826,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 6533,
+            "repo_age_days": 416,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 377,
+            "pr_count": 1404,
+            "star_fork_ratio": 11.22
+          },
+          "trending_days": 13,
+          "first_seen": "2026-11-18T00:00:00.000Z"
+        },
+        {
+          "id": "mjmirza/app-store-compliance",
+          "name": "app-store-compliance",
+          "owner": "mjmirza",
+          "url": "https://github.com/mjmirza/app-store-compliance",
+          "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+          "ai_summary": "app-store-compliance 是一个面向 AI / Skills / Agent 场景的开源项目，使用 S…",
+          "language": "Shell",
+          "stars": 9402,
+          "forks": 781,
+          "stars_today": 715,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 3290,
+            "repo_age_days": 176,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 42,
+            "pr_count": 1026,
+            "star_fork_ratio": 12.04
+          },
+          "trending_days": 11,
+          "first_seen": "2026-11-20T00:00:00.000Z"
+        },
+        {
+          "id": "firecrawl/firecrawl",
+          "name": "firecrawl",
+          "owner": "firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+          "ai_summary": "firecrawl 是一个面向 Skills / Agent 场景的开源项目，使用 TypeScript 开发。",
+          "language": "TypeScript",
+          "stars": 213294,
+          "forks": 11339,
+          "stars_today": 655,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 1279,
+            "repo_age_days": 958,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 844,
+            "pr_count": 4882,
+            "star_fork_ratio": 18.81
+          },
+          "trending_days": 11,
+          "first_seen": "2026-11-20T00:00:00.000Z"
+        },
+        {
+          "id": "HKUDS/CLI-Anything",
+          "name": "CLI-Anything",
+          "owner": "HKUDS",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+          "ai_summary": "CLI-Anything 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开发。",
+          "language": "Python",
+          "stars": 68499,
+          "forks": 6373,
+          "stars_today": 622,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 95,
+          "security_details": {
+            "author_age_days": 1477,
+            "repo_age_days": 266,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 345,
+            "pr_count": 520,
+            "star_fork_ratio": 10.75
+          },
+          "trending_days": 12,
+          "first_seen": "2026-11-19T00:00:00.000Z"
+        },
+        {
+          "id": "zhouxiaoka/autoclip",
+          "name": "autoclip",
+          "owner": "zhouxiaoka",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+          "ai_summary": "AutoClip｜The open-source OpusClip alternative — local-first…",
+          "language": "Python",
+          "stars": 19056,
+          "forks": 2724,
+          "stars_today": 557,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 2133,
+            "repo_age_days": 510,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 39,
+            "pr_count": 527,
+            "star_fork_ratio": 7
+          },
+          "trending_days": 11,
+          "first_seen": "2026-11-20T00:00:00.000Z"
+        },
+        {
+          "id": "mvanhorn/last30days-skill",
+          "name": "last30days-skill",
+          "owner": "mvanhorn",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+          "ai_summary": "last30days-skill 是一个面向 AI / Skills / Agent 场景的开源项目，使用 Pytho…",
+          "language": "Python",
+          "stars": 77810,
+          "forks": 6989,
+          "stars_today": 552,
+          "stars_this_week": 4898,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 5878,
+            "repo_age_days": 310,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 37,
+            "pr_count": 1317,
+            "star_fork_ratio": 11.13
+          },
+          "trending_days": 14,
+          "first_seen": "2026-11-17T00:00:00.000Z"
+        },
+        {
+          "id": "cathrynlavery/diagram-design",
+          "name": "diagram-design",
+          "owner": "cathrynlavery",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "ai_summary": "diagram-design 是一个面向 AI 场景的开源项目，使用 HTML 开发。",
+          "language": "HTML",
+          "stars": 75803,
+          "forks": 5229,
+          "stars_today": 530,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 2761,
+            "repo_age_days": 227,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 40,
+            "pr_count": 389,
+            "star_fork_ratio": 14.5
+          },
+          "trending_days": 11,
+          "first_seen": "2026-11-20T00:00:00.000Z"
+        },
+        {
+          "id": "toeverything/AFFiNE",
+          "name": "AFFiNE",
+          "owner": "toeverything",
+          "url": "https://github.com/toeverything/AFFiNE",
+          "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+          "ai_summary": "AFFiNE 是一个面向 AI 场景的开源项目，使用 TypeScript 开发。",
+          "language": "TypeScript",
+          "stars": 80571,
+          "forks": 6017,
+          "stars_today": 458,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 2121,
+            "repo_age_days": 1582,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 651,
+            "pr_count": 10845,
+            "star_fork_ratio": 13.39
+          },
+          "trending_days": 11,
+          "first_seen": "2026-11-20T00:00:00.000Z"
+        },
+        {
+          "id": "jingyaogong/minimind",
+          "name": "minimind",
+          "owner": "jingyaogong",
+          "url": "https://github.com/jingyaogong/minimind",
+          "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+          "ai_summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch …",
+          "language": "Python",
+          "stars": 73347,
+          "forks": 9690,
+          "stars_today": 353,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 2448,
+            "repo_age_days": 856,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 74,
+            "pr_count": 212,
+            "star_fork_ratio": 7.57
+          },
+          "trending_days": 11,
+          "first_seen": "2026-11-20T00:00:00.000Z"
+        },
+        {
+          "id": "google-labs-code/stitch-skills",
+          "name": "stitch-skills",
+          "owner": "google-labs-code",
+          "url": "https://github.com/google-labs-code/stitch-skills",
+          "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+          "ai_summary": "stitch-skills 是一个面向 AI / Skills / Agent 场景的开源项目，使用 TypeScri…",
+          "language": "TypeScript",
+          "stars": 14583,
+          "forks": 1763,
+          "stars_today": 332,
+          "stars_this_week": 2387,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 85,
+          "security_details": {
+            "author_age_days": 1007,
+            "repo_age_days": 317,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 26,
+            "pr_count": 86,
+            "star_fork_ratio": 8.27
+          },
+          "trending_days": 15,
+          "first_seen": "2026-11-16T00:00:00.000Z"
+        },
+        {
+          "id": "Tracer-Cloud/opensre",
+          "name": "opensre",
+          "owner": "Tracer-Cloud",
+          "url": "https://github.com/Tracer-Cloud/opensre",
+          "description": "The open-source agent for CI/CD reliability.",
+          "ai_summary": "opensre 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开发。",
+          "language": "Python",
+          "stars": 16837,
+          "forks": 2291,
+          "stars_today": 309,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 85,
+          "security_details": {
+            "author_age_days": 674,
+            "repo_age_days": 321,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 51,
+            "pr_count": 4477,
+            "star_fork_ratio": 7.35
+          },
+          "trending_days": 10,
+          "first_seen": "2026-11-21T00:00:00.000Z"
+        },
+        {
+          "id": "openvinotoolkit/openvino",
+          "name": "openvino",
+          "owner": "openvinotoolkit",
+          "url": "https://github.com/openvinotoolkit/openvino",
+          "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+          "ai_summary": "openvino 是一个面向 AI 场景的开源项目，使用 C++ 开发。",
+          "language": "C++",
+          "stars": 13224,
+          "forks": 3944,
+          "stars_today": 101,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 2630,
+            "repo_age_days": 2967,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 1251,
+            "pr_count": 35661,
+            "star_fork_ratio": 3.35
+          },
+          "trending_days": 11,
+          "first_seen": "2026-11-20T00:00:00.000Z"
+        },
+        {
+          "id": "kajisho5/ffmpeg-skill",
+          "name": "ffmpeg-skill",
+          "owner": "kajisho5",
+          "url": "https://github.com/kajisho5/ffmpeg-skill",
+          "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+          "ai_summary": "ffmpeg-skill 是一个面向 AI / Skills / Agent 场景的开源项目，使用 Python 开发。",
+          "language": "Python",
+          "stars": 12822,
+          "forks": 1029,
+          "stars_today": 0,
+          "stars_this_week": 3016,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 3779,
+            "repo_age_days": 87,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 16,
+            "pr_count": 591,
+            "star_fork_ratio": 12.46
+          },
+          "trending_days": 8,
+          "first_seen": "2026-11-23T00:00:00.000Z"
+        },
+        {
+          "id": "n8n-io/nod",
+          "name": "nod",
+          "owner": "n8n-io",
+          "url": "https://github.com/n8n-io/nod",
+          "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+          "ai_summary": "nod 是一个面向 Skills / Agent 场景的开源项目，使用 TypeScript 开发。",
+          "language": "TypeScript",
+          "stars": 5407,
+          "forks": 795,
+          "stars_today": 0,
+          "stars_this_week": 2065,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 2921,
+            "repo_age_days": 65,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 136,
+            "pr_count": 1458,
+            "star_fork_ratio": 6.8
+          },
+          "trending_days": 1,
+          "first_seen": "2026-11-30T00:00:00.000Z"
+        }
+      ],
+      "stats": {
+        "total": 15,
+        "hot": 15,
+        "gem": 0,
+        "by_tag": {
+          "AI": 10,
+          "Skills": 10,
+          "Agent": 9
+        }
+      }
     }
   ]
 }
