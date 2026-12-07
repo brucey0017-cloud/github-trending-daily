@@ -2290,6 +2290,467 @@
           "Crypto": 1
         }
       }
+    },
+    {
+      "date": "2026-12-07",
+      "generated_at": "2026-12-07T09:50:42.210Z",
+      "projects": [
+        {
+          "id": "RinDig/icm-architect",
+          "name": "icm-architect",
+          "owner": "RinDig",
+          "url": "https://github.com/RinDig/icm-architect",
+          "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+          "ai_summary": "icm-architect 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开发。",
+          "language": "Python",
+          "stars": 7789,
+          "forks": 711,
+          "stars_today": 2723,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 902,
+            "repo_age_days": 141,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 21,
+            "pr_count": 25,
+            "star_fork_ratio": 10.95
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-07T00:00:00.000Z"
+        },
+        {
+          "id": "Niko1221/Strata",
+          "name": "Strata",
+          "owner": "Niko1221",
+          "url": "https://github.com/Niko1221/Strata",
+          "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "ai_summary": "Strata 是一个面向 AI 场景的开源项目，使用 C++ 开发。",
+          "language": "C++",
+          "stars": 55189,
+          "forks": 6368,
+          "stars_today": 1170,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 1982,
+            "repo_age_days": 73,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 2462,
+            "pr_count": 4127,
+            "star_fork_ratio": 8.67
+          },
+          "trending_days": 2,
+          "first_seen": "2026-12-06T00:00:00.000Z"
+        },
+        {
+          "id": "Infisical/infisical",
+          "name": "infisical",
+          "owner": "Infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+          "ai_summary": "infisical 是一个面向 AI / Skills / Agent 场景的开源项目，使用 TypeScript 开…",
+          "language": "TypeScript",
+          "stars": 32794,
+          "forks": 2848,
+          "stars_today": 702,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 1630,
+            "repo_age_days": 1584,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 912,
+            "pr_count": 8495,
+            "star_fork_ratio": 11.51
+          },
+          "trending_days": 2,
+          "first_seen": "2026-12-06T00:00:00.000Z"
+        },
+        {
+          "id": "unslothai/unsloth",
+          "name": "unsloth",
+          "owner": "unslothai",
+          "url": "https://github.com/unslothai/unsloth",
+          "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+          "ai_summary": "unsloth 是一个面向 AI 场景的开源项目，使用 Python 开发。",
+          "language": "Python",
+          "stars": 81859,
+          "forks": 7792,
+          "stars_today": 476,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 1117,
+            "repo_age_days": 1103,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 774,
+            "pr_count": 16029,
+            "star_fork_ratio": 10.51
+          },
+          "trending_days": 2,
+          "first_seen": "2026-12-06T00:00:00.000Z"
+        },
+        {
+          "id": "ChromeDevTools/chrome-devtools-mcp",
+          "name": "chrome-devtools-mcp",
+          "owner": "ChromeDevTools",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "description": "Chrome DevTools for coding agents",
+          "ai_summary": "chrome-devtools-mcp 是一个面向 Skills / Agent 场景的开源项目，使用 TypeScr…",
+          "language": "TypeScript",
+          "stars": 61550,
+          "forks": 5153,
+          "stars_today": 405,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 4298,
+            "repo_age_days": 451,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 78,
+            "pr_count": 2316,
+            "star_fork_ratio": 11.94
+          },
+          "trending_days": 3,
+          "first_seen": "2026-12-05T00:00:00.000Z"
+        },
+        {
+          "id": "ArnasDon/wacrm",
+          "name": "wacrm",
+          "owner": "ArnasDon",
+          "url": "https://github.com/ArnasDon/wacrm",
+          "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+          "ai_summary": "wacrm 是一个面向 Skills 场景的开源项目，使用 TypeScript 开发。",
+          "language": "TypeScript",
+          "stars": 3753,
+          "forks": 7555,
+          "stars_today": 357,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Skills"
+          ],
+          "security_score": 85,
+          "security_details": {
+            "author_age_days": 2482,
+            "repo_age_days": 234,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 41,
+            "pr_count": 656,
+            "star_fork_ratio": 0.5
+          },
+          "trending_days": 2,
+          "first_seen": "2026-12-06T00:00:00.000Z"
+        },
+        {
+          "id": "jundot/omlx",
+          "name": "omlx",
+          "owner": "jundot",
+          "url": "https://github.com/jundot/omlx",
+          "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+          "ai_summary": "omlx 是一个面向 AI 场景的开源项目，使用 Python 开发。",
+          "language": "Python",
+          "stars": 24874,
+          "forks": 2475,
+          "stars_today": 306,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 2418,
+            "repo_age_days": 296,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 503,
+            "pr_count": 3142,
+            "star_fork_ratio": 10.05
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-07T00:00:00.000Z"
+        },
+        {
+          "id": "bitcoin/bitcoin",
+          "name": "bitcoin",
+          "owner": "bitcoin",
+          "url": "https://github.com/bitcoin/bitcoin",
+          "description": "Bitcoin Core integration/staging tree",
+          "ai_summary": "bitcoin 是一个面向 Crypto 场景的开源项目，使用 C++ 开发。",
+          "language": "C++",
+          "stars": 91930,
+          "forks": 39787,
+          "stars_today": 276,
+          "stars_this_week": 724,
+          "category": "hot",
+          "tags": [
+            "Crypto"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 5832,
+            "repo_age_days": 5831,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 881,
+            "pr_count": 25767,
+            "star_fork_ratio": 2.31
+          },
+          "trending_days": 2,
+          "first_seen": "2026-12-06T00:00:00.000Z"
+        },
+        {
+          "id": "stablyai/orca",
+          "name": "orca",
+          "owner": "stablyai",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "ai_summary": "orca 是一个面向 AI 场景的开源项目，使用 TypeScript 开发。",
+          "language": "TypeScript",
+          "stars": 161802,
+          "forks": 10402,
+          "stars_today": 0,
+          "stars_this_week": 15240,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 95,
+          "security_details": {
+            "author_age_days": 1370,
+            "repo_age_days": 265,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 11480,
+            "pr_count": 42082,
+            "star_fork_ratio": 15.55
+          },
+          "trending_days": 3,
+          "first_seen": "2026-12-05T00:00:00.000Z"
+        },
+        {
+          "id": "elementalsouls/Claude-BugHunter",
+          "name": "Claude-BugHunter",
+          "owner": "elementalsouls",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+          "ai_summary": "Claude-BugHunter 是一个面向 AI / Skills 场景的开源项目，使用 Python 开发。",
+          "language": "Python",
+          "stars": 36088,
+          "forks": 3542,
+          "stars_today": 0,
+          "stars_this_week": 7983,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 2804,
+            "repo_age_days": 215,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 16,
+            "pr_count": 308,
+            "star_fork_ratio": 10.19
+          },
+          "trending_days": 2,
+          "first_seen": "2026-12-06T00:00:00.000Z"
+        },
+        {
+          "id": "VoltAgent/awesome-design-md",
+          "name": "awesome-design-md",
+          "owner": "VoltAgent",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "ai_summary": "awesome-design-md 是一个面向 Skills / Agent 场景的开源项目，使用 多语言 开发。",
+          "language": "",
+          "stars": 136287,
+          "forks": 14943,
+          "stars_today": 0,
+          "stars_this_week": 5939,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 85,
+          "security_details": {
+            "author_age_days": 646,
+            "repo_age_days": 250,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 305,
+            "pr_count": 66,
+            "star_fork_ratio": 9.12
+          },
+          "trending_days": 3,
+          "first_seen": "2026-12-05T00:00:00.000Z"
+        },
+        {
+          "id": "obra/superpowers",
+          "name": "superpowers",
+          "owner": "obra",
+          "url": "https://github.com/obra/superpowers",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "ai_summary": "superpowers 是一个面向 Skills / Agent 场景的开源项目，使用 Shell 开发。",
+          "language": "Shell",
+          "stars": 334152,
+          "forks": 29943,
+          "stars_today": 0,
+          "stars_this_week": 5642,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 6540,
+            "repo_age_days": 423,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 390,
+            "pr_count": 1409,
+            "star_fork_ratio": 11.16
+          },
+          "trending_days": 19,
+          "first_seen": "2026-11-18T00:00:00.000Z"
+        },
+        {
+          "id": "cathrynlavery/diagram-design",
+          "name": "diagram-design",
+          "owner": "cathrynlavery",
+          "url": "https://github.com/cathrynlavery/diagram-design",
+          "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "ai_summary": "diagram-design 是一个面向 AI 场景的开源项目，使用 HTML 开发。",
+          "language": "HTML",
+          "stars": 80108,
+          "forks": 5588,
+          "stars_today": 0,
+          "stars_this_week": 4658,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 2768,
+            "repo_age_days": 234,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 47,
+            "pr_count": 406,
+            "star_fork_ratio": 14.34
+          },
+          "trending_days": 17,
+          "first_seen": "2026-11-20T00:00:00.000Z"
+        },
+        {
+          "id": "mvanhorn/last30days-skill",
+          "name": "last30days-skill",
+          "owner": "mvanhorn",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+          "ai_summary": "last30days-skill 是一个面向 AI / Skills / Agent 场景的开源项目，使用 Pytho…",
+          "language": "Python",
+          "stars": 81652,
+          "forks": 7570,
+          "stars_today": 0,
+          "stars_this_week": 4233,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 5885,
+            "repo_age_days": 317,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 55,
+            "pr_count": 1389,
+            "star_fork_ratio": 10.79
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-07T00:00:00.000Z"
+        },
+        {
+          "id": "zhouxiaoka/autoclip",
+          "name": "autoclip",
+          "owner": "zhouxiaoka",
+          "url": "https://github.com/zhouxiaoka/autoclip",
+          "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+          "ai_summary": "AutoClip｜The open-source OpusClip alternative — local-first…",
+          "language": "Python",
+          "stars": 22851,
+          "forks": 3103,
+          "stars_today": 0,
+          "stars_this_week": 4162,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 2140,
+            "repo_age_days": 517,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 53,
+            "pr_count": 641,
+            "star_fork_ratio": 7.36
+          },
+          "trending_days": 17,
+          "first_seen": "2026-11-20T00:00:00.000Z"
+        }
+      ],
+      "stats": {
+        "total": 15,
+        "hot": 15,
+        "gem": 0,
+        "by_tag": {
+          "Skills": 8,
+          "Agent": 6,
+          "AI": 9,
+          "Crypto": 1
+        }
+      }
     }
   ]
 }
