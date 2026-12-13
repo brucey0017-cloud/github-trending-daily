@@ -5081,6 +5081,475 @@
           "Skills": 10
         }
       }
+    },
+    {
+      "date": "2026-12-13",
+      "generated_at": "2026-12-13T14:26:51.675Z",
+      "projects": [
+        {
+          "id": "twobirdsfly/Hentai-Park",
+          "name": "Hentai-Park",
+          "owner": "twobirdsfly",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "ai_summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保…",
+          "language": "TypeScript",
+          "stars": 10994,
+          "forks": 1376,
+          "stars_today": 1651,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "内容创作"
+          ],
+          "security_score": 80,
+          "security_details": {
+            "author_age_days": 1812,
+            "repo_age_days": 63,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 33,
+            "pr_count": 31,
+            "star_fork_ratio": 7.99
+          },
+          "trending_days": 2,
+          "first_seen": "2026-12-12T00:00:00.000Z"
+        },
+        {
+          "id": "DietrichGebert/ponytail",
+          "name": "ponytail",
+          "owner": "DietrichGebert",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "ai_summary": "ponytail 是一个面向 AI / Skills / Agent 场景的开源项目，使用 JavaScript 开发。",
+          "language": "JavaScript",
+          "stars": 211385,
+          "forks": 12646,
+          "stars_today": 1323,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 95,
+          "security_details": {
+            "author_age_days": 1273,
+            "repo_age_days": 184,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 357,
+            "pr_count": 1043,
+            "star_fork_ratio": 16.72
+          },
+          "trending_days": 3,
+          "first_seen": "2026-12-11T00:00:00.000Z"
+        },
+        {
+          "id": "mksglu/context-mode",
+          "name": "context-mode",
+          "owner": "mksglu",
+          "url": "https://github.com/mksglu/context-mode",
+          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "ai_summary": "context-mode 是一个面向 AI / Skills / Agent 场景的开源项目，使用 JavaScrip…",
+          "language": "JavaScript",
+          "stars": 38538,
+          "forks": 2752,
+          "stars_today": 1067,
+          "stars_this_week": 2655,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 4761,
+            "repo_age_days": 293,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 18,
+            "pr_count": 0,
+            "star_fork_ratio": 14
+          },
+          "trending_days": 5,
+          "first_seen": "2026-12-09T00:00:00.000Z"
+        },
+        {
+          "id": "cloudflare/security-audit-skill",
+          "name": "security-audit-skill",
+          "owner": "cloudflare",
+          "url": "https://github.com/cloudflare/security-audit-skill",
+          "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+          "ai_summary": "security-audit-skill 是一个面向 Skills / Agent 场景的开源项目，使用 JavaSc…",
+          "language": "JavaScript",
+          "stars": 86716,
+          "forks": 6284,
+          "stars_today": 835,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 6015,
+            "repo_age_days": 178,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 171,
+            "pr_count": 118,
+            "star_fork_ratio": 13.8
+          },
+          "trending_days": 3,
+          "first_seen": "2026-12-11T00:00:00.000Z"
+        },
+        {
+          "id": "NousResearch/hermes-agent",
+          "name": "hermes-agent",
+          "owner": "NousResearch",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description": "The agent that grows with you",
+          "ai_summary": "hermes-agent 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开发。",
+          "language": "Python",
+          "stars": 271430,
+          "forks": 62287,
+          "stars_today": 579,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 80,
+          "security_details": {
+            "author_age_days": 1302,
+            "repo_age_days": 508,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 55741,
+            "pr_count": 123260,
+            "star_fork_ratio": 4.36
+          },
+          "trending_days": 2,
+          "first_seen": "2026-12-12T00:00:00.000Z"
+        },
+        {
+          "id": "AlexsJones/llmfit",
+          "name": "llmfit",
+          "owner": "AlexsJones",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+          "ai_summary": "llmfit 是一个面向 AI 场景的开源项目，使用 Rust 开发。",
+          "language": "Rust",
+          "stars": 40032,
+          "forks": 2668,
+          "stars_today": 193,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 5490,
+            "repo_age_days": 300,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 82,
+            "pr_count": 1024,
+            "star_fork_ratio": 15
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-13T00:00:00.000Z"
+        },
+        {
+          "id": "stablyai/orca",
+          "name": "orca",
+          "owner": "stablyai",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "ai_summary": "orca 是一个面向 AI 场景的开源项目，使用 TypeScript 开发。",
+          "language": "TypeScript",
+          "stars": 178982,
+          "forks": 11548,
+          "stars_today": 0,
+          "stars_this_week": 19818,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 95,
+          "security_details": {
+            "author_age_days": 1376,
+            "repo_age_days": 271,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 12641,
+            "pr_count": 46919,
+            "star_fork_ratio": 15.5
+          },
+          "trending_days": 9,
+          "first_seen": "2026-12-05T00:00:00.000Z"
+        },
+        {
+          "id": "Niko1221/Strata",
+          "name": "Strata",
+          "owner": "Niko1221",
+          "url": "https://github.com/Niko1221/Strata",
+          "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "ai_summary": "Strata 是一个面向 AI 场景的开源项目，使用 C++ 开发。",
+          "language": "C++",
+          "stars": 62165,
+          "forks": 7012,
+          "stars_today": 0,
+          "stars_this_week": 9798,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 1988,
+            "repo_age_days": 79,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 2603,
+            "pr_count": 4712,
+            "star_fork_ratio": 8.87
+          },
+          "trending_days": 5,
+          "first_seen": "2026-12-09T00:00:00.000Z"
+        },
+        {
+          "id": "hindsightai/hindsight",
+          "name": "hindsight",
+          "owner": "hindsightai",
+          "url": "https://github.com/hindsightai/hindsight",
+          "description": "Hindsight: Agent Memory That Learns",
+          "ai_summary": "hindsight 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开发。",
+          "language": "Python",
+          "stars": 72365,
+          "forks": 9065,
+          "stars_today": 0,
+          "stars_this_week": 7402,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 80,
+          "security_details": {
+            "author_age_days": 329,
+            "repo_age_days": 409,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 238,
+            "pr_count": 4873,
+            "star_fork_ratio": 7.98
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-13T00:00:00.000Z"
+        },
+        {
+          "id": "RinDig/icm-architect",
+          "name": "icm-architect",
+          "owner": "RinDig",
+          "url": "https://github.com/RinDig/icm-architect",
+          "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+          "ai_summary": "icm-architect 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开发。",
+          "language": "Python",
+          "stars": 11857,
+          "forks": 1014,
+          "stars_today": 0,
+          "stars_this_week": 6557,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 908,
+            "repo_age_days": 148,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 33,
+            "pr_count": 39,
+            "star_fork_ratio": 11.69
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-13T00:00:00.000Z"
+        },
+        {
+          "id": "VoltAgent/awesome-design-md",
+          "name": "awesome-design-md",
+          "owner": "VoltAgent",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "ai_summary": "awesome-design-md 是一个面向 Skills / Agent 场景的开源项目，使用 多语言 开发。",
+          "language": "",
+          "stars": 139958,
+          "forks": 15191,
+          "stars_today": 0,
+          "stars_this_week": 5515,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 85,
+          "security_details": {
+            "author_age_days": 652,
+            "repo_age_days": 256,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 310,
+            "pr_count": 69,
+            "star_fork_ratio": 9.21
+          },
+          "trending_days": 9,
+          "first_seen": "2026-12-05T00:00:00.000Z"
+        },
+        {
+          "id": "tt-a1i/archify",
+          "name": "archify",
+          "owner": "tt-a1i",
+          "url": "https://github.com/tt-a1i/archify",
+          "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+          "ai_summary": "archify 是一个面向 AI / Skills / Agent 场景的开源项目，使用 JavaScript 开发。",
+          "language": "JavaScript",
+          "stars": 109362,
+          "forks": 7547,
+          "stars_today": 0,
+          "stars_this_week": 5224,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 2702,
+            "repo_age_days": 242,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 395,
+            "pr_count": 1289,
+            "star_fork_ratio": 14.49
+          },
+          "trending_days": 1,
+          "first_seen": "2026-12-13T00:00:00.000Z"
+        },
+        {
+          "id": "langbot-app/LangBot",
+          "name": "LangBot",
+          "owner": "langbot-app",
+          "url": "https://github.com/langbot-app/LangBot",
+          "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "ai_summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、…",
+          "language": "Python",
+          "stars": 24330,
+          "forks": 2538,
+          "stars_today": 0,
+          "stars_this_week": 4248,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 749,
+            "repo_age_days": 1467,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 79,
+            "pr_count": 1844,
+            "star_fork_ratio": 9.59
+          },
+          "trending_days": 5,
+          "first_seen": "2026-12-09T00:00:00.000Z"
+        },
+        {
+          "id": "BitterSecurity/Decepticon",
+          "name": "Decepticon",
+          "owner": "BitterSecurity",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "ai_summary": "Decepticon 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开发。",
+          "language": "Python",
+          "stars": 11470,
+          "forks": 1991,
+          "stars_today": 0,
+          "stars_this_week": 3784,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 580,
+            "repo_age_days": 555,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 12,
+            "pr_count": 1158,
+            "star_fork_ratio": 5.76
+          },
+          "trending_days": 6,
+          "first_seen": "2026-12-08T00:00:00.000Z"
+        },
+        {
+          "id": "PurpleDoubleD/locally-uncensored",
+          "name": "locally-uncensored",
+          "owner": "PurpleDoubleD",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+          "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+          "ai_summary": "locally-uncensored 是一个面向 AI / Skills / Agent 场景的开源项目，使用 Typ…",
+          "language": "TypeScript",
+          "stars": 8380,
+          "forks": 1147,
+          "stars_today": 0,
+          "stars_this_week": 3177,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 85,
+          "security_details": {
+            "author_age_days": 497,
+            "repo_age_days": 263,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 48,
+            "pr_count": 80,
+            "star_fork_ratio": 7.31
+          },
+          "trending_days": 2,
+          "first_seen": "2026-12-12T00:00:00.000Z"
+        }
+      ],
+      "stats": {
+        "total": 15,
+        "hot": 15,
+        "gem": 0,
+        "by_tag": {
+          "AI": 9,
+          "内容创作": 1,
+          "Skills": 11,
+          "Agent": 11
+        }
+      }
     }
   ]
 }
