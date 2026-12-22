@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T07:16:18.587Z",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T07:33:42.190Z",
   "projects": [
     {
       "id": "Leonxlnx/cinetic",
@@ -10,10 +10,10 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "ai_summary": "cinetic 是一个面向 Skills / Agent 场景的开源项目，使用 TypeScript 开发。",
       "language": "TypeScript",
-      "stars": 7483,
-      "forks": 487,
-      "stars_today": 1369,
-      "stars_this_week": 4287,
+      "stars": 9473,
+      "forks": 596,
+      "stars_today": 1926,
+      "stars_this_week": 6203,
       "category": "hot",
       "tags": [
         "Skills",
@@ -21,47 +21,16 @@
       ],
       "security_score": 90,
       "security_details": {
-        "author_age_days": 535,
-        "repo_age_days": 83,
+        "author_age_days": 536,
+        "repo_age_days": 84,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 22,
-        "pr_count": 32,
-        "star_fork_ratio": 15.37
+        "issue_count": 43,
+        "pr_count": 52,
+        "star_fork_ratio": 15.89
       },
-      "trending_days": 3,
+      "trending_days": 4,
       "first_seen": "2026-12-19T00:00:00.000Z"
-    },
-    {
-      "id": "sickn33/agentic-awesome-skills",
-      "name": "agentic-awesome-skills",
-      "owner": "sickn33",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "ai_summary": "agentic-awesome-skills 是一个面向 AI / Skills / Agent 场景的开源项目，使用…",
-      "language": "Python",
-      "stars": 53015,
-      "forks": 7656,
-      "stars_today": 613,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI",
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 85,
-      "security_details": {
-        "author_age_days": 805,
-        "repo_age_days": 340,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 12,
-        "pr_count": 3047,
-        "star_fork_ratio": 6.92
-      },
-      "trending_days": 1,
-      "first_seen": "2026-12-21T00:00:00.000Z"
     },
     {
       "id": "fastrepl/anarlog",
@@ -71,9 +40,69 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "ai_summary": "anarlog 是一个面向 AI 场景的开源项目，使用 Rust 开发。",
       "language": "Rust",
-      "stars": 12004,
-      "forks": 944,
-      "stars_today": 533,
+      "stars": 12797,
+      "forks": 983,
+      "stars_today": 793,
+      "stars_this_week": 2079,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 1216,
+        "repo_age_days": 743,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 35,
+        "pr_count": 7782,
+        "star_fork_ratio": 13.02
+      },
+      "trending_days": 3,
+      "first_seen": "2026-12-20T00:00:00.000Z"
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills",
+      "name": "agentic-awesome-skills",
+      "owner": "sickn33",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "ai_summary": "agentic-awesome-skills 是一个面向 AI / Skills / Agent 场景的开源项目，使用…",
+      "language": "Python",
+      "stars": 53753,
+      "forks": 7730,
+      "stars_today": 753,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 80,
+      "security_details": {
+        "author_age_days": 806,
+        "repo_age_days": 341,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 9,
+        "pr_count": 3090,
+        "star_fork_ratio": 6.95
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "id": "NVIDIA/garak",
+      "name": "garak",
+      "owner": "NVIDIA",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "ai_summary": "garak 是一个面向 AI 场景的开源项目，使用 Python 开发。",
+      "language": "Python",
+      "stars": 12122,
+      "forks": 1847,
+      "stars_today": 678,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -81,28 +110,59 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 1215,
-        "repo_age_days": 742,
+        "author_age_days": 5338,
+        "repo_age_days": 1321,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 22,
-        "pr_count": 7728,
-        "star_fork_ratio": 12.72
+        "issue_count": 731,
+        "pr_count": 1503,
+        "star_fork_ratio": 6.56
       },
-      "trending_days": 2,
-      "first_seen": "2026-12-20T00:00:00.000Z"
+      "trending_days": 1,
+      "first_seen": "2026-12-22T00:00:00.000Z"
     },
     {
-      "id": "HiveForensics-AI/knolo-core",
-      "name": "knolo-core",
-      "owner": "HiveForensics-AI",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "ai_summary": "knolo-core 是一个面向 AI / Skills / Agent 场景的开源项目，使用 JavaScript …",
+      "id": "affaan-m/ECC",
+      "name": "ECC",
+      "owner": "affaan-m",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "ai_summary": "ECC 是一个面向 AI / Skills / Agent 场景的开源项目，使用 JavaScript 开发。",
       "language": "JavaScript",
-      "stars": 976,
-      "forks": 340,
-      "stars_today": 327,
+      "stars": 326463,
+      "forks": 47671,
+      "stars_today": 616,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 85,
+      "security_details": {
+        "author_age_days": 1416,
+        "repo_age_days": 338,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 213,
+        "pr_count": 3068,
+        "star_fork_ratio": 6.85
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "MengTo/Skills",
+      "name": "Skills",
+      "owner": "MengTo",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "ai_summary": "Skills 是一个面向 AI / Skills / Agent 场景的开源项目，使用 HTML 开发。",
+      "language": "HTML",
+      "stars": 12711,
+      "forks": 1370,
+      "stars_today": 505,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -112,45 +172,46 @@
       ],
       "security_score": 90,
       "security_details": {
-        "author_age_days": 2647,
-        "repo_age_days": 483,
+        "author_age_days": 5571,
+        "repo_age_days": 321,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 1190,
-        "pr_count": 2029,
-        "star_fork_ratio": 2.87
+        "issue_count": 25,
+        "pr_count": 16,
+        "star_fork_ratio": 9.28
       },
       "trending_days": 1,
-      "first_seen": "2026-12-21T00:00:00.000Z"
+      "first_seen": "2026-12-22T00:00:00.000Z"
     },
     {
-      "id": "SnailSploit/Claude-Red",
-      "name": "Claude-Red",
-      "owner": "SnailSploit",
-      "url": "https://github.com/SnailSploit/Claude-Red",
-      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-      "ai_summary": "Claude-Red 是一个面向 AI / Skills 场景的开源项目，使用 Python 开发。",
-      "language": "Python",
-      "stars": 13123,
-      "forks": 1855,
-      "stars_today": 188,
+      "id": "HiveForensics-AI/knolo-core",
+      "name": "knolo-core",
+      "owner": "HiveForensics-AI",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "ai_summary": "knolo-core 是一个面向 AI / Skills / Agent 场景的开源项目，使用 JavaScript …",
+      "language": "JavaScript",
+      "stars": 1275,
+      "forks": 370,
+      "stars_today": 471,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
         "AI",
-        "Skills"
+        "Skills",
+        "Agent"
       ],
-      "security_score": 95,
+      "security_score": 90,
       "security_details": {
-        "author_age_days": 1835,
-        "repo_age_days": 292,
+        "author_age_days": 2649,
+        "repo_age_days": 484,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 50,
-        "pr_count": 55,
-        "star_fork_ratio": 7.07
+        "issue_count": 1406,
+        "pr_count": 2344,
+        "star_fork_ratio": 3.45
       },
-      "trending_days": 1,
+      "trending_days": 2,
       "first_seen": "2026-12-21T00:00:00.000Z"
     },
     {
@@ -161,9 +222,9 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "ai_summary": "jcode 是一个面向 Skills / Agent 场景的开源项目，使用 Rust 开发。",
       "language": "Rust",
-      "stars": 23215,
-      "forks": 2738,
-      "stars_today": 180,
+      "stars": 23545,
+      "forks": 2766,
+      "stars_today": 442,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -172,45 +233,166 @@
       ],
       "security_score": 95,
       "security_details": {
-        "author_age_days": 1863,
-        "repo_age_days": 349,
+        "author_age_days": 1864,
+        "repo_age_days": 350,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 1180,
-        "pr_count": 997,
-        "star_fork_ratio": 8.48
+        "issue_count": 1233,
+        "pr_count": 1034,
+        "star_fork_ratio": 8.51
       },
-      "trending_days": 1,
+      "trending_days": 2,
       "first_seen": "2026-12-21T00:00:00.000Z"
     },
     {
-      "id": "stablyai/orca",
-      "name": "orca",
-      "owner": "stablyai",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "ai_summary": "orca 是一个面向 AI 场景的开源项目，使用 TypeScript 开发。",
-      "language": "TypeScript",
-      "stars": 200139,
-      "forks": 12969,
-      "stars_today": 0,
-      "stars_this_week": 19558,
+      "id": "deepseek-ai/3FS",
+      "name": "3FS",
+      "owner": "deepseek-ai",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "ai_summary": "3FS 是一个面向 AI 场景的开源项目，使用 C++ 开发。",
+      "language": "C++",
+      "stars": 11811,
+      "forks": 1273,
+      "stars_today": 396,
+      "stars_this_week": 830,
       "category": "hot",
       "tags": [
         "AI"
       ],
-      "security_score": 95,
+      "security_score": 90,
       "security_details": {
-        "author_age_days": 1384,
-        "repo_age_days": 279,
+        "author_age_days": 1160,
+        "repo_age_days": 662,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 15210,
-        "pr_count": 52360,
-        "star_fork_ratio": 15.43
+        "issue_count": 232,
+        "pr_count": 261,
+        "star_fork_ratio": 9.28
       },
-      "trending_days": 3,
-      "first_seen": "2026-12-19T00:00:00.000Z"
+      "trending_days": 1,
+      "first_seen": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "HKUDS/Vibe-Trading",
+      "name": "Vibe-Trading",
+      "owner": "HKUDS",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "ai_summary": "Vibe-Trading 是一个面向 金融 / Skills / Agent 场景的开源项目，使用 Python 开发。",
+      "language": "Python",
+      "stars": 41947,
+      "forks": 6718,
+      "stars_today": 311,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "金融",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 85,
+      "security_details": {
+        "author_age_days": 1498,
+        "repo_age_days": 264,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 73,
+        "pr_count": 1724,
+        "star_fork_ratio": 6.24
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "HuskerMinion/techo5",
+      "name": "techo5",
+      "owner": "HuskerMinion",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "ai_summary": "techo5 是一个面向 AI 场景的开源项目，使用 Go 开发。",
+      "language": "Go",
+      "stars": 1835,
+      "forks": 229,
+      "stars_today": 159,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 90,
+      "security_details": {
+        "author_age_days": 3513,
+        "repo_age_days": 98,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 50,
+        "pr_count": 479,
+        "star_fork_ratio": 8.01
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "ZhuLinsen/daily_stock_analysis",
+      "name": "daily_stock_analysis",
+      "owner": "ZhuLinsen",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "ai_summary": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-power…",
+      "language": "Python",
+      "stars": 78375,
+      "forks": 60302,
+      "stars_today": 137,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "金融",
+        "AI"
+      ],
+      "security_score": 85,
+      "security_details": {
+        "author_age_days": 3036,
+        "repo_age_days": 346,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 65,
+        "pr_count": 1883,
+        "star_fork_ratio": 1.3
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "scenario-labs/skills",
+      "name": "skills",
+      "owner": "scenario-labs",
+      "url": "https://github.com/scenario-labs/skills",
+      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "ai_summary": "skills 是一个面向 AI / Skills / Agent 场景的开源项目，使用 Python 开发。",
+      "language": "Python",
+      "stars": 5861,
+      "forks": 546,
+      "stars_today": 115,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 2280,
+        "repo_age_days": 131,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 62,
+        "pr_count": 501,
+        "star_fork_ratio": 10.73
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-22T00:00:00.000Z"
     },
     {
       "id": "twobirdsfly/Hentai-Park",
@@ -220,10 +402,10 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "ai_summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保…",
       "language": "TypeScript",
-      "stars": 22174,
-      "forks": 2206,
+      "stars": 23959,
+      "forks": 2346,
       "stars_today": 0,
-      "stars_this_week": 10070,
+      "stars_this_week": 9060,
       "category": "hot",
       "tags": [
         "AI",
@@ -231,15 +413,15 @@
       ],
       "security_score": 90,
       "security_details": {
-        "author_age_days": 1819,
-        "repo_age_days": 71,
+        "author_age_days": 1820,
+        "repo_age_days": 72,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 34,
-        "pr_count": 65,
-        "star_fork_ratio": 10.05
+        "issue_count": 52,
+        "pr_count": 90,
+        "star_fork_ratio": 10.21
       },
-      "trending_days": 10,
+      "trending_days": 11,
       "first_seen": "2026-12-12T00:00:00.000Z"
     },
     {
@@ -250,10 +432,10 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "ai_summary": "Decepticon 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开发。",
       "language": "Python",
-      "stars": 21288,
-      "forks": 3583,
+      "stars": 22112,
+      "forks": 3726,
       "stars_today": 0,
-      "stars_this_week": 9491,
+      "stars_this_week": 8514,
       "category": "hot",
       "tags": [
         "Skills",
@@ -261,198 +443,16 @@
       ],
       "security_score": 90,
       "security_details": {
-        "author_age_days": 588,
-        "repo_age_days": 562,
+        "author_age_days": 589,
+        "repo_age_days": 563,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 81,
-        "pr_count": 1465,
-        "star_fork_ratio": 5.94
+        "issue_count": 83,
+        "pr_count": 1481,
+        "star_fork_ratio": 5.93
       },
-      "trending_days": 14,
+      "trending_days": 15,
       "first_seen": "2026-12-08T00:00:00.000Z"
-    },
-    {
-      "id": "mattpocock/skills",
-      "name": "skills",
-      "owner": "mattpocock",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "ai_summary": "skills 是一个面向 AI / Skills / Agent 场景的开源项目，使用 Shell 开发。",
-      "language": "Shell",
-      "stars": 354065,
-      "forks": 30010,
-      "stars_today": 0,
-      "stars_this_week": 7773,
-      "category": "hot",
-      "tags": [
-        "AI",
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 100,
-      "security_details": {
-        "author_age_days": 3519,
-        "repo_age_days": 320,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 232,
-        "pr_count": 286,
-        "star_fork_ratio": 11.8
-      },
-      "trending_days": 7,
-      "first_seen": "2026-12-15T00:00:00.000Z"
-    },
-    {
-      "id": "mksglu/context-mode",
-      "name": "context-mode",
-      "owner": "mksglu",
-      "url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "ai_summary": "context-mode 是一个面向 AI / Skills / Agent 场景的开源项目，使用 JavaScrip…",
-      "language": "JavaScript",
-      "stars": 43411,
-      "forks": 2862,
-      "stars_today": 0,
-      "stars_this_week": 4725,
-      "category": "hot",
-      "tags": [
-        "AI",
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 100,
-      "security_details": {
-        "author_age_days": 4769,
-        "repo_age_days": 301,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 34,
-        "pr_count": 0,
-        "star_fork_ratio": 15.17
-      },
-      "trending_days": 13,
-      "first_seen": "2026-12-09T00:00:00.000Z"
-    },
-    {
-      "id": "shanraisshan/claude-code-best-practice",
-      "name": "claude-code-best-practice",
-      "owner": "shanraisshan",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "ai_summary": "claude-code-best-practice 是一个面向 AI / Skills / Agent 场景的开源项目…",
-      "language": "HTML",
-      "stars": 74560,
-      "forks": 7220,
-      "stars_today": 0,
-      "stars_this_week": 4495,
-      "category": "hot",
-      "tags": [
-        "AI",
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 100,
-      "security_details": {
-        "author_age_days": 4283,
-        "repo_age_days": 415,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 80,
-        "pr_count": 266,
-        "star_fork_ratio": 10.33
-      },
-      "trending_days": 6,
-      "first_seen": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "id": "openai/plugins",
-      "name": "plugins",
-      "owner": "openai",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "ai_summary": "plugins 是一个面向 AI 场景的开源项目，使用 JavaScript 开发。",
-      "language": "JavaScript",
-      "stars": 12511,
-      "forks": 1463,
-      "stars_today": 0,
-      "stars_this_week": 3746,
-      "category": "hot",
-      "tags": [
-        "AI"
-      ],
-      "security_score": 90,
-      "security_details": {
-        "author_age_days": 4096,
-        "repo_age_days": 291,
-        "has_license": false,
-        "has_readme": true,
-        "issue_count": 115,
-        "pr_count": 496,
-        "star_fork_ratio": 8.55
-      },
-      "trending_days": 7,
-      "first_seen": "2026-12-15T00:00:00.000Z"
-    },
-    {
-      "id": "NousResearch/hermes-agent",
-      "name": "hermes-agent",
-      "owner": "NousResearch",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "ai_summary": "hermes-agent 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开发。",
-      "language": "Python",
-      "stars": 274984,
-      "forks": 62870,
-      "stars_today": 0,
-      "stars_this_week": 3706,
-      "category": "hot",
-      "tags": [
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 80,
-      "security_details": {
-        "author_age_days": 1310,
-        "repo_age_days": 516,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 57998,
-        "pr_count": 126452,
-        "star_fork_ratio": 4.37
-      },
-      "trending_days": 10,
-      "first_seen": "2026-12-12T00:00:00.000Z"
-    },
-    {
-      "id": "google-gemini/gemini-skills",
-      "name": "gemini-skills",
-      "owner": "google-gemini",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "ai_summary": "gemini-skills 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开发。",
-      "language": "Python",
-      "stars": 7504,
-      "forks": 743,
-      "stars_today": 0,
-      "stars_this_week": 2090,
-      "category": "hot",
-      "tags": [
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 95,
-      "security_details": {
-        "author_age_days": 1025,
-        "repo_age_days": 318,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 25,
-        "pr_count": 101,
-        "star_fork_ratio": 10.1
-      },
-      "trending_days": 4,
-      "first_seen": "2026-12-18T00:00:00.000Z"
     }
   ],
   "stats": {
@@ -460,9 +460,10 @@
     "hot": 15,
     "gem": 0,
     "by_tag": {
-      "Skills": 11,
-      "Agent": 10,
-      "AI": 10,
+      "Skills": 9,
+      "Agent": 9,
+      "AI": 11,
+      "金融": 2,
       "内容创作": 1
     }
   }
