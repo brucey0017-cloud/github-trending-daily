@@ -1,65 +1,37 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T07:40:07.795Z",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T07:16:48.817Z",
   "projects": [
     {
-      "id": "stablyai/orca",
-      "name": "orca",
-      "owner": "stablyai",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "ai_summary": "orca 是一个面向 AI 场景的开源项目，使用 TypeScript 开发。",
-      "language": "TypeScript",
-      "stars": 211908,
-      "forks": 13767,
-      "stars_today": 3035,
+      "id": "ccch1mneyyy/dsh-Go",
+      "name": "dsh-Go",
+      "owner": "ccch1mneyyy",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "ai_summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Age…",
+      "language": "Dart",
+      "stars": 78421,
+      "forks": 3266,
+      "stars_today": 2375,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
-        "AI"
-      ],
-      "security_score": 95,
-      "security_details": {
-        "author_age_days": 1388,
-        "repo_age_days": 283,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 14203,
-        "pr_count": 56286,
-        "star_fork_ratio": 15.39
-      },
-      "trending_days": 1,
-      "first_seen": "2026-12-25T00:00:00.000Z"
-    },
-    {
-      "id": "NVIDIA/NOCA",
-      "name": "NOCA",
-      "owner": "NVIDIA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "ai_summary": "NOCA 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开发。",
-      "language": "Python",
-      "stars": 12592,
-      "forks": 1077,
-      "stars_today": 1669,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
+        "AI",
         "Skills",
         "Agent"
       ],
-      "security_score": 100,
+      "security_score": 80,
       "security_details": {
-        "author_age_days": 5341,
-        "repo_age_days": 156,
+        "author_age_days": 286,
+        "repo_age_days": 61,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 106,
-        "pr_count": 77,
-        "star_fork_ratio": 11.69
+        "issue_count": 2179,
+        "pr_count": 1729,
+        "star_fork_ratio": 24.01
       },
-      "trending_days": 3,
-      "first_seen": "2026-12-23T00:00:00.000Z"
+      "trending_days": 1,
+      "first_seen": "2026-12-26T00:00:00.000Z"
     },
     {
       "id": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -69,9 +41,9 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "ai_summary": "ui-ux-pro-max-skill 是一个面向 AI / Skills 场景的开源项目，使用 Python 开发。",
       "language": "Python",
-      "stars": 170647,
-      "forks": 17772,
-      "stars_today": 1251,
+      "stars": 172062,
+      "forks": 17894,
+      "stars_today": 1962,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -80,45 +52,16 @@
       ],
       "security_score": 90,
       "security_details": {
-        "author_age_days": 389,
-        "repo_age_days": 389,
+        "author_age_days": 390,
+        "repo_age_days": 390,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 154,
-        "pr_count": 520,
-        "star_fork_ratio": 9.6
+        "issue_count": 186,
+        "pr_count": 561,
+        "star_fork_ratio": 9.62
       },
-      "trending_days": 3,
+      "trending_days": 4,
       "first_seen": "2026-12-23T00:00:00.000Z"
-    },
-    {
-      "id": "pingdotgg/t3code",
-      "name": "t3code",
-      "owner": "pingdotgg",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "ai_summary": "t3code 是一个面向 AI 场景的开源项目，使用 TypeScript 开发。",
-      "language": "TypeScript",
-      "stars": 111367,
-      "forks": 18404,
-      "stars_today": 1051,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI"
-      ],
-      "security_score": 95,
-      "security_details": {
-        "author_age_days": 1953,
-        "repo_age_days": 319,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 2754,
-        "pr_count": 43579,
-        "star_fork_ratio": 6.05
-      },
-      "trending_days": 1,
-      "first_seen": "2026-12-25T00:00:00.000Z"
     },
     {
       "id": "kalil0321/reverse-api-engineer",
@@ -128,26 +71,55 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "ai_summary": "reverse-api-engineer 是一个面向 AI 场景的开源项目，使用 Python 开发。",
       "language": "Python",
-      "stars": 10504,
-      "forks": 978,
-      "stars_today": 986,
-      "stars_this_week": 3416,
+      "stars": 11882,
+      "forks": 1096,
+      "stars_today": 1504,
+      "stars_this_week": 4978,
       "category": "hot",
       "tags": [
         "AI"
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 1897,
-        "repo_age_days": 366,
+        "author_age_days": 1898,
+        "repo_age_days": 367,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 8,
-        "pr_count": 224,
-        "star_fork_ratio": 10.74
+        "issue_count": 19,
+        "pr_count": 233,
+        "star_fork_ratio": 10.84
+      },
+      "trending_days": 3,
+      "first_seen": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "pingdotgg/t3code",
+      "name": "t3code",
+      "owner": "pingdotgg",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "ai_summary": "t3code 是一个面向 AI 场景的开源项目，使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 112576,
+      "forks": 18540,
+      "stars_today": 1281,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 95,
+      "security_details": {
+        "author_age_days": 1954,
+        "repo_age_days": 320,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 2816,
+        "pr_count": 44048,
+        "star_fork_ratio": 6.07
       },
       "trending_days": 2,
-      "first_seen": "2026-12-24T00:00:00.000Z"
+      "first_seen": "2026-12-25T00:00:00.000Z"
     },
     {
       "id": "google-gemini/demolab",
@@ -157,25 +129,25 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "ai_summary": "demolab 是一个面向 Skills 场景的开源项目，使用 JavaScript 开发。",
       "language": "JavaScript",
-      "stars": 9641,
-      "forks": 606,
-      "stars_today": 560,
+      "stars": 10348,
+      "forks": 642,
+      "stars_today": 870,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
         "Skills"
       ],
-      "security_score": 80,
+      "security_score": 85,
       "security_details": {
-        "author_age_days": 1029,
-        "repo_age_days": 65,
+        "author_age_days": 1030,
+        "repo_age_days": 66,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 9,
-        "pr_count": 12,
-        "star_fork_ratio": 15.91
+        "issue_count": 12,
+        "pr_count": 14,
+        "star_fork_ratio": 16.12
       },
-      "trending_days": 1,
+      "trending_days": 2,
       "first_seen": "2026-12-25T00:00:00.000Z"
     },
     {
@@ -186,9 +158,9 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "ai_summary": "open-code-review 是一个面向 AI / Skills / Agent 场景的开源项目，使用 Go 开发。",
       "language": "Go",
-      "stars": 60978,
-      "forks": 4713,
-      "stars_today": 444,
+      "stars": 61377,
+      "forks": 4750,
+      "stars_today": 469,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -198,223 +170,16 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 5278,
-        "repo_age_days": 221,
+        "author_age_days": 5279,
+        "repo_age_days": 222,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 324,
-        "pr_count": 1552,
-        "star_fork_ratio": 12.94
-      },
-      "trending_days": 2,
-      "first_seen": "2026-12-24T00:00:00.000Z"
-    },
-    {
-      "id": "anthropics/sandbox-runtime",
-      "name": "sandbox-runtime",
-      "owner": "anthropics",
-      "url": "https://github.com/anthropics/sandbox-runtime",
-      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-      "ai_summary": "sandbox-runtime 是一个面向 AI 场景的开源项目，使用 TypeScript 开发。",
-      "language": "TypeScript",
-      "stars": 8507,
-      "forks": 762,
-      "stars_today": 435,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI"
-      ],
-      "security_score": 100,
-      "security_details": {
-        "author_age_days": 2196,
-        "repo_age_days": 431,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 428,
-        "pr_count": 709,
-        "star_fork_ratio": 11.16
-      },
-      "trending_days": 1,
-      "first_seen": "2026-12-25T00:00:00.000Z"
-    },
-    {
-      "id": "earendil-works/pi",
-      "name": "pi",
-      "owner": "earendil-works",
-      "url": "https://github.com/earendil-works/pi",
-      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "ai_summary": "pi 是一个面向 AI / Skills / Agent 场景的开源项目，使用 TypeScript 开发。",
-      "language": "TypeScript",
-      "stars": 129548,
-      "forks": 16830,
-      "stars_today": 422,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI",
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 90,
-      "security_details": {
-        "author_age_days": 617,
-        "repo_age_days": 502,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 346,
-        "pr_count": 4272,
-        "star_fork_ratio": 7.7
+        "issue_count": 338,
+        "pr_count": 1570,
+        "star_fork_ratio": 12.92
       },
       "trending_days": 3,
-      "first_seen": "2026-12-23T00:00:00.000Z"
-    },
-    {
-      "id": "anthropics/skills",
-      "name": "skills",
-      "owner": "anthropics",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "ai_summary": "skills 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开发。",
-      "language": "Python",
-      "stars": 212049,
-      "forks": 24718,
-      "stars_today": 414,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 95,
-      "security_details": {
-        "author_age_days": 2196,
-        "repo_age_days": 458,
-        "has_license": false,
-        "has_readme": true,
-        "issue_count": 1674,
-        "pr_count": 1665,
-        "star_fork_ratio": 8.58
-      },
-      "trending_days": 1,
-      "first_seen": "2026-12-25T00:00:00.000Z"
-    },
-    {
-      "id": "fastrepl/anarlog",
-      "name": "anarlog",
-      "owner": "fastrepl",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "ai_summary": "anarlog 是一个面向 AI 场景的开源项目，使用 Rust 开发。",
-      "language": "Rust",
-      "stars": 14316,
-      "forks": 1056,
-      "stars_today": 373,
-      "stars_this_week": 3757,
-      "category": "hot",
-      "tags": [
-        "AI"
-      ],
-      "security_score": 100,
-      "security_details": {
-        "author_age_days": 1219,
-        "repo_age_days": 746,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 45,
-        "pr_count": 7904,
-        "star_fork_ratio": 13.56
-      },
-      "trending_days": 6,
-      "first_seen": "2026-12-20T00:00:00.000Z"
-    },
-    {
-      "id": "Thysrael/Horizon",
-      "name": "Horizon",
-      "owner": "Thysrael",
-      "url": "https://github.com/Thysrael/Horizon",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "ai_summary": "📡 Your own AI-powered news radar. Generates daily briefing…",
-      "language": "Python",
-      "stars": 17276,
-      "forks": 2491,
-      "stars_today": 361,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI"
-      ],
-      "security_score": 90,
-      "security_details": {
-        "author_age_days": 2267,
-        "repo_age_days": 307,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 5,
-        "pr_count": 199,
-        "star_fork_ratio": 6.94
-      },
-      "trending_days": 1,
-      "first_seen": "2026-12-25T00:00:00.000Z"
-    },
-    {
-      "id": "google/skills",
-      "name": "skills",
-      "owner": "google",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "ai_summary": "skills 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开发。",
-      "language": "Python",
-      "stars": 27566,
-      "forks": 2277,
-      "stars_today": 267,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "Skills",
-        "Agent"
-      ],
-      "security_score": 100,
-      "security_details": {
-        "author_age_days": 5455,
-        "repo_age_days": 268,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 55,
-        "pr_count": 187,
-        "star_fork_ratio": 12.11
-      },
-      "trending_days": 1,
-      "first_seen": "2026-12-25T00:00:00.000Z"
-    },
-    {
-      "id": "f/prompts.chat",
-      "name": "prompts.chat",
-      "owner": "f",
-      "url": "https://github.com/f/prompts.chat",
-      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "ai_summary": "prompts.chat 是一个面向 AI 场景的开源项目，使用 MDX 开发。",
-      "language": "MDX",
-      "stars": 181363,
-      "forks": 22939,
-      "stars_today": 127,
-      "stars_this_week": 0,
-      "category": "hot",
-      "tags": [
-        "AI"
-      ],
-      "security_score": 100,
-      "security_details": {
-        "author_age_days": 6167,
-        "repo_age_days": 1480,
-        "has_license": true,
-        "has_readme": true,
-        "issue_count": 123,
-        "pr_count": 1080,
-        "star_fork_ratio": 7.91
-      },
-      "trending_days": 1,
-      "first_seen": "2026-12-25T00:00:00.000Z"
+      "first_seen": "2026-12-24T00:00:00.000Z"
     },
     {
       "id": "pydantic/monty",
@@ -424,9 +189,9 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "ai_summary": "monty 是一个面向 AI 场景的开源项目，使用 Rust 开发。",
       "language": "Rust",
-      "stars": 9958,
-      "forks": 588,
-      "stars_today": 118,
+      "stars": 10312,
+      "forks": 613,
+      "stars_today": 294,
       "stars_this_week": 0,
       "category": "hot",
       "tags": [
@@ -434,16 +199,256 @@
       ],
       "security_score": 100,
       "security_details": {
-        "author_age_days": 1599,
-        "repo_age_days": 1306,
+        "author_age_days": 1600,
+        "repo_age_days": 1307,
         "has_license": true,
         "has_readme": true,
-        "issue_count": 321,
-        "pr_count": 1421,
-        "star_fork_ratio": 16.94
+        "issue_count": 338,
+        "pr_count": 1440,
+        "star_fork_ratio": 16.82
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "BerriAI/litellm",
+      "name": "litellm",
+      "owner": "BerriAI",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "ai_summary": "litellm 是一个面向 AI 场景的开源项目，使用 Python 开发。",
+      "language": "Python",
+      "stars": 66113,
+      "forks": 14430,
+      "stars_today": 271,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 80,
+      "security_details": {
+        "author_age_days": 1460,
+        "repo_age_days": 1248,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 6485,
+        "pr_count": 44993,
+        "star_fork_ratio": 4.58
       },
       "trending_days": 1,
-      "first_seen": "2026-12-25T00:00:00.000Z"
+      "first_seen": "2026-12-26T00:00:00.000Z"
+    },
+    {
+      "id": "0x0funky/agent-sprite-forge",
+      "name": "agent-sprite-forge",
+      "owner": "0x0funky",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "ai_summary": "agent-sprite-forge 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开…",
+      "language": "Python",
+      "stars": 7560,
+      "forks": 745,
+      "stars_today": 142,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 90,
+      "security_details": {
+        "author_age_days": 1165,
+        "repo_age_days": 246,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 17,
+        "pr_count": 9,
+        "star_fork_ratio": 10.15
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-26T00:00:00.000Z"
+    },
+    {
+      "id": "Leonxlnx/cinetic",
+      "name": "cinetic",
+      "owner": "Leonxlnx",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "ai_summary": "cinetic 是一个面向 Skills / Agent 场景的开源项目，使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 13169,
+      "forks": 818,
+      "stars_today": 0,
+      "stars_this_week": 9306,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 90,
+      "security_details": {
+        "author_age_days": 540,
+        "repo_age_days": 88,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 63,
+        "pr_count": 70,
+        "star_fork_ratio": 16.1
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-26T00:00:00.000Z"
+    },
+    {
+      "id": "fastrepl/anarlog",
+      "name": "anarlog",
+      "owner": "fastrepl",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "ai_summary": "anarlog 是一个面向 AI 场景的开源项目，使用 Rust 开发。",
+      "language": "Rust",
+      "stars": 14530,
+      "forks": 1068,
+      "stars_today": 0,
+      "stars_this_week": 4169,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 1220,
+        "repo_age_days": 747,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 31,
+        "pr_count": 7927,
+        "star_fork_ratio": 13.6
+      },
+      "trending_days": 7,
+      "first_seen": "2026-12-20T00:00:00.000Z"
+    },
+    {
+      "id": "HKUDS/Vibe-Trading",
+      "name": "Vibe-Trading",
+      "owner": "HKUDS",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "ai_summary": "Vibe-Trading 是一个面向 金融 / Skills / Agent 场景的开源项目，使用 Python 开发。",
+      "language": "Python",
+      "stars": 43783,
+      "forks": 6876,
+      "stars_today": 0,
+      "stars_this_week": 3482,
+      "category": "hot",
+      "tags": [
+        "金融",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 85,
+      "security_details": {
+        "author_age_days": 1502,
+        "repo_age_days": 268,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 110,
+        "pr_count": 1755,
+        "star_fork_ratio": 6.37
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-26T00:00:00.000Z"
+    },
+    {
+      "id": "sickn33/agentic-awesome-skills",
+      "name": "agentic-awesome-skills",
+      "owner": "sickn33",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "ai_summary": "agentic-awesome-skills 是一个面向 AI / Skills / Agent 场景的开源项目，使用…",
+      "language": "Python",
+      "stars": 55099,
+      "forks": 7886,
+      "stars_today": 0,
+      "stars_this_week": 3351,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 80,
+      "security_details": {
+        "author_age_days": 810,
+        "repo_age_days": 345,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 8,
+        "pr_count": 3218,
+        "star_fork_ratio": 6.99
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-26T00:00:00.000Z"
+    },
+    {
+      "id": "shanraisshan/claude-code-best-practice",
+      "name": "claude-code-best-practice",
+      "owner": "shanraisshan",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "ai_summary": "claude-code-best-practice 是一个面向 AI / Skills / Agent 场景的开源项目…",
+      "language": "HTML",
+      "stars": 75962,
+      "forks": 7339,
+      "stars_today": 0,
+      "stars_this_week": 2788,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 4288,
+        "repo_age_days": 420,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 84,
+        "pr_count": 269,
+        "star_fork_ratio": 10.35
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-26T00:00:00.000Z"
+    },
+    {
+      "id": "NVIDIA/garak",
+      "name": "garak",
+      "owner": "NVIDIA",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "ai_summary": "garak 是一个面向 AI 场景的开源项目，使用 Python 开发。",
+      "language": "Python",
+      "stars": 13278,
+      "forks": 1945,
+      "stars_today": 0,
+      "stars_this_week": 2675,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 5342,
+        "repo_age_days": 1325,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 753,
+        "pr_count": 1533,
+        "star_fork_ratio": 6.83
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-26T00:00:00.000Z"
     }
   ],
   "stats": {
@@ -452,8 +457,9 @@
     "gem": 0,
     "by_tag": {
       "AI": 11,
-      "Skills": 7,
-      "Agent": 5
+      "Skills": 9,
+      "Agent": 7,
+      "金融": 1
     }
   }
 }
