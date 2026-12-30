@@ -1,0 +1,468 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T07:54:47.162Z",
+  "projects": [
+    {
+      "id": "BitterSecurity/Decepticon",
+      "name": "Decepticon",
+      "owner": "BitterSecurity",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "ai_summary": "Decepticon 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开发。",
+      "language": "Python",
+      "stars": 30950,
+      "forks": 5443,
+      "stars_today": 2508,
+      "stars_this_week": 7201,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 90,
+      "security_details": {
+        "author_age_days": 597,
+        "repo_age_days": 571,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 111,
+        "pr_count": 1867,
+        "star_fork_ratio": 5.69
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "0x0funky/agent-sprite-forge",
+      "name": "agent-sprite-forge",
+      "owner": "0x0funky",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "ai_summary": "agent-sprite-forge 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开…",
+      "language": "Python",
+      "stars": 13843,
+      "forks": 1121,
+      "stars_today": 2086,
+      "stars_this_week": 5225,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 95,
+      "security_details": {
+        "author_age_days": 1169,
+        "repo_age_days": 250,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 21,
+        "pr_count": 62,
+        "star_fork_ratio": 12.35
+      },
+      "trending_days": 5,
+      "first_seen": "2026-12-26T00:00:00.000Z"
+    },
+    {
+      "id": "thisnick/agent-wechat",
+      "name": "agent-wechat",
+      "owner": "thisnick",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "ai_summary": "Open source WeChat client alternative for desktop, CLI, API…",
+      "language": "Rust",
+      "stars": 5544,
+      "forks": 2232,
+      "stars_today": 1877,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 85,
+      "security_details": {
+        "author_age_days": 4297,
+        "repo_age_days": 331,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 80,
+        "pr_count": 1284,
+        "star_fork_ratio": 2.48
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "Panniantong/Agent-Reach",
+      "name": "Agent-Reach",
+      "owner": "Panniantong",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "ai_summary": "Agent-Reach 是一个面向 AI / Skills / Agent 场景的开源项目，使用 Python 开发。",
+      "language": "Python",
+      "stars": 130759,
+      "forks": 11725,
+      "stars_today": 1676,
+      "stars_this_week": 6938,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 2247,
+        "repo_age_days": 309,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 323,
+        "pr_count": 826,
+        "star_fork_ratio": 11.15
+      },
+      "trending_days": 3,
+      "first_seen": "2026-12-28T00:00:00.000Z"
+    },
+    {
+      "id": "Thysrael/Horizon",
+      "name": "Horizon",
+      "owner": "Thysrael",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "ai_summary": "📡 Your personal AI news radar. Less noise, more signal. | …",
+      "language": "Python",
+      "stars": 24188,
+      "forks": 3116,
+      "stars_today": 1197,
+      "stars_this_week": 7285,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 95,
+      "security_details": {
+        "author_age_days": 2272,
+        "repo_age_days": 312,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 69,
+        "pr_count": 370,
+        "star_fork_ratio": 7.76
+      },
+      "trending_days": 4,
+      "first_seen": "2026-12-27T00:00:00.000Z"
+    },
+    {
+      "id": "mattpocock/skills",
+      "name": "skills",
+      "owner": "mattpocock",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "ai_summary": "skills 是一个面向 AI / Skills / Agent 场景的开源项目，使用 Shell 开发。",
+      "language": "Shell",
+      "stars": 361372,
+      "forks": 30576,
+      "stars_today": 1134,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 3528,
+        "repo_age_days": 329,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 231,
+        "pr_count": 295,
+        "star_fork_ratio": 11.82
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "id": "pbakaus/impeccable",
+      "name": "impeccable",
+      "owner": "pbakaus",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "ai_summary": "impeccable 是一个面向 AI / Skills / Agent 场景的开源项目，使用 Rust 开发。",
+      "language": "Rust",
+      "stars": 133319,
+      "forks": 8166,
+      "stars_today": 561,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 6575,
+        "repo_age_days": 409,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 79,
+        "pr_count": 1719,
+        "star_fork_ratio": 16.33
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "id": "NousResearch/hermes-agent",
+      "name": "hermes-agent",
+      "owner": "NousResearch",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "ai_summary": "hermes-agent 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开发。",
+      "language": "Python",
+      "stars": 277747,
+      "forks": 63868,
+      "stars_today": 390,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 80,
+      "security_details": {
+        "author_age_days": 1319,
+        "repo_age_days": 525,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 58186,
+        "pr_count": 130477,
+        "star_fork_ratio": 4.35
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "id": "shinyobjectz/raea",
+      "name": "raea",
+      "owner": "shinyobjectz",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "ai_summary": "raea 是一个面向 AI 场景的开源项目，使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 8383,
+      "forks": 623,
+      "stars_today": 295,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 90,
+      "security_details": {
+        "author_age_days": 689,
+        "repo_age_days": 72,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 14,
+        "pr_count": 845,
+        "star_fork_ratio": 13.46
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "id": "infiniflow/ragflow",
+      "name": "ragflow",
+      "owner": "infiniflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "ai_summary": "ragflow 是一个面向 Skills / Agent 场景的开源项目，使用 Go 开发。",
+      "language": "Go",
+      "stars": 96874,
+      "forks": 11880,
+      "stars_today": 280,
+      "stars_this_week": 0,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 2322,
+        "repo_age_days": 1114,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 963,
+        "pr_count": 15168,
+        "star_fork_ratio": 8.15
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "ai_summary": "ui-ux-pro-max-skill 是一个面向 AI / Skills 场景的开源项目，使用 Python 开发。",
+      "language": "Python",
+      "stars": 176069,
+      "forks": 18207,
+      "stars_today": 0,
+      "stars_this_week": 8920,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills"
+      ],
+      "security_score": 90,
+      "security_details": {
+        "author_age_days": 394,
+        "repo_age_days": 394,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 262,
+        "pr_count": 623,
+        "star_fork_ratio": 9.67
+      },
+      "trending_days": 2,
+      "first_seen": "2026-12-29T00:00:00.000Z"
+    },
+    {
+      "id": "kalil0321/reverse-api-engineer",
+      "name": "reverse-api-engineer",
+      "owner": "kalil0321",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "ai_summary": "reverse-api-engineer 是一个面向 AI 场景的开源项目，使用 Python 开发。",
+      "language": "Python",
+      "stars": 15611,
+      "forks": 1453,
+      "stars_today": 0,
+      "stars_this_week": 8120,
+      "category": "hot",
+      "tags": [
+        "AI"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 1902,
+        "repo_age_days": 371,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 21,
+        "pr_count": 300,
+        "star_fork_ratio": 10.74
+      },
+      "trending_days": 7,
+      "first_seen": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "id": "NVIDIA/NOCA",
+      "name": "NOCA",
+      "owner": "NVIDIA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "ai_summary": "NOCA 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开发。",
+      "language": "Python",
+      "stars": 14680,
+      "forks": 1318,
+      "stars_today": 0,
+      "stars_this_week": 7007,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 5346,
+        "repo_age_days": 161,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 126,
+        "pr_count": 82,
+        "star_fork_ratio": 11.14
+      },
+      "trending_days": 1,
+      "first_seen": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "id": "Leonxlnx/cinetic",
+      "name": "cinetic",
+      "owner": "Leonxlnx",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "ai_summary": "cinetic 是一个面向 Skills / Agent 场景的开源项目，使用 TypeScript 开发。",
+      "language": "TypeScript",
+      "stars": 15989,
+      "forks": 1023,
+      "stars_today": 0,
+      "stars_this_week": 5743,
+      "category": "hot",
+      "tags": [
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 90,
+      "security_details": {
+        "author_age_days": 544,
+        "repo_age_days": 92,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 72,
+        "pr_count": 86,
+        "star_fork_ratio": 15.63
+      },
+      "trending_days": 5,
+      "first_seen": "2026-12-26T00:00:00.000Z"
+    },
+    {
+      "id": "opendatalab/MinerU",
+      "name": "MinerU",
+      "owner": "opendatalab",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "ai_summary": "MinerU 是一个面向 AI / Skills / Agent 场景的开源项目，使用 Python 开发。",
+      "language": "Python",
+      "stars": 89186,
+      "forks": 7205,
+      "stars_today": 0,
+      "stars_this_week": 3455,
+      "category": "hot",
+      "tags": [
+        "AI",
+        "Skills",
+        "Agent"
+      ],
+      "security_score": 100,
+      "security_details": {
+        "author_age_days": 1814,
+        "repo_age_days": 1034,
+        "has_license": true,
+        "has_readme": true,
+        "issue_count": 11,
+        "pr_count": 2129,
+        "star_fork_ratio": 12.38
+      },
+      "trending_days": 3,
+      "first_seen": "2026-12-28T00:00:00.000Z"
+    }
+  ],
+  "stats": {
+    "total": 15,
+    "hot": 15,
+    "gem": 0,
+    "by_tag": {
+      "Skills": 12,
+      "Agent": 11,
+      "AI": 9
+    }
+  }
+}
