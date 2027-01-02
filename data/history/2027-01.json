@@ -465,6 +465,472 @@
           "Agent": 9
         }
       }
+    },
+    {
+      "date": "2027-01-02",
+      "generated_at": "2027-01-02T07:45:01.809Z",
+      "projects": [
+        {
+          "id": "mattpocock/skills",
+          "name": "skills",
+          "owner": "mattpocock",
+          "url": "https://github.com/mattpocock/skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "ai_summary": "skills 是一个面向 AI / Skills / Agent 场景的开源项目，使用 Shell 开发。",
+          "language": "Shell",
+          "stars": 365255,
+          "forks": 30877,
+          "stars_today": 1051,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 3531,
+            "repo_age_days": 332,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 241,
+            "pr_count": 295,
+            "star_fork_ratio": 11.83
+          },
+          "trending_days": 4,
+          "first_seen": "2026-12-30T00:00:00.000Z"
+        },
+        {
+          "id": "firecrawl/firecrawl",
+          "name": "firecrawl",
+          "owner": "firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+          "ai_summary": "firecrawl 是一个面向 Skills / Agent 场景的开源项目，使用 TypeScript 开发。",
+          "language": "TypeScript",
+          "stars": 228648,
+          "forks": 11935,
+          "stars_today": 909,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 1312,
+            "repo_age_days": 991,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 1361,
+            "pr_count": 5478,
+            "star_fork_ratio": 19.16
+          },
+          "trending_days": 3,
+          "first_seen": "2026-12-31T00:00:00.000Z"
+        },
+        {
+          "id": "soxoj/maigret",
+          "name": "maigret",
+          "owner": "soxoj",
+          "url": "https://github.com/soxoj/maigret",
+          "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+          "ai_summary": "maigret 是一个面向 AI 场景的开源项目，使用 Python 开发。",
+          "language": "Python",
+          "stars": 43963,
+          "forks": 3640,
+          "stars_today": 684,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 3427,
+            "repo_age_days": 2379,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 82,
+            "pr_count": 2012,
+            "star_fork_ratio": 12.08
+          },
+          "trending_days": 2,
+          "first_seen": "2027-01-01T00:00:00.000Z"
+        },
+        {
+          "id": "KeygraphHQ/shannon",
+          "name": "shannon",
+          "owner": "KeygraphHQ",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+          "ai_summary": "shannon 是一个面向 AI 场景的开源项目，使用 TypeScript 开发。",
+          "language": "TypeScript",
+          "stars": 56585,
+          "forks": 6662,
+          "stars_today": 444,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 835,
+            "repo_age_days": 462,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 33,
+            "pr_count": 339,
+            "star_fork_ratio": 8.49
+          },
+          "trending_days": 2,
+          "first_seen": "2027-01-01T00:00:00.000Z"
+        },
+        {
+          "id": "DavidHDev/react-bits",
+          "name": "react-bits",
+          "owner": "DavidHDev",
+          "url": "https://github.com/DavidHDev/react-bits",
+          "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+          "ai_summary": "react-bits 是一个面向 AI / Skills / Agent 场景的开源项目，使用 JavaScript …",
+          "language": "JavaScript",
+          "stars": 56964,
+          "forks": 2970,
+          "stars_today": 397,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 2848,
+            "repo_age_days": 879,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 10,
+            "pr_count": 365,
+            "star_fork_ratio": 19.18
+          },
+          "trending_days": 1,
+          "first_seen": "2027-01-02T00:00:00.000Z"
+        },
+        {
+          "id": "hatchet-dev/hatchet",
+          "name": "hatchet",
+          "owner": "hatchet-dev",
+          "url": "https://github.com/hatchet-dev/hatchet",
+          "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+          "ai_summary": "hatchet 是一个面向 AI / Skills / Agent 场景的开源项目，使用 Go 开发。",
+          "language": "Go",
+          "stars": 9234,
+          "forks": 626,
+          "stars_today": 309,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 1508,
+            "repo_age_days": 1113,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 62,
+            "pr_count": 5207,
+            "star_fork_ratio": 14.75
+          },
+          "trending_days": 1,
+          "first_seen": "2027-01-02T00:00:00.000Z"
+        },
+        {
+          "id": "unslothai/unsloth",
+          "name": "unsloth",
+          "owner": "unslothai",
+          "url": "https://github.com/unslothai/unsloth",
+          "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+          "ai_summary": "unsloth 是一个面向 AI 场景的开源项目，使用 Python 开发。",
+          "language": "Python",
+          "stars": 86710,
+          "forks": 8141,
+          "stars_today": 200,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 1143,
+            "repo_age_days": 1129,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 1213,
+            "pr_count": 23100,
+            "star_fork_ratio": 10.65
+          },
+          "trending_days": 1,
+          "first_seen": "2027-01-02T00:00:00.000Z"
+        },
+        {
+          "id": "huggingface/speech-to-speech",
+          "name": "speech-to-speech",
+          "owner": "huggingface",
+          "url": "https://github.com/huggingface/speech-to-speech",
+          "description": "Build voice agents with open-source models",
+          "ai_summary": "speech-to-speech 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开发。",
+          "language": "Python",
+          "stars": 14899,
+          "forks": 1821,
+          "stars_today": 195,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 3610,
+            "repo_age_days": 877,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 137,
+            "pr_count": 733,
+            "star_fork_ratio": 8.18
+          },
+          "trending_days": 1,
+          "first_seen": "2027-01-02T00:00:00.000Z"
+        },
+        {
+          "id": "NVIDIA/SkillEvaluator",
+          "name": "SkillEvaluator",
+          "owner": "NVIDIA",
+          "url": "https://github.com/NVIDIA/SkillEvaluator",
+          "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+          "ai_summary": "SkillEvaluator 是一个面向 AI / Skills / Agent 场景的开源项目，使用 Python …",
+          "language": "Python",
+          "stars": 6069,
+          "forks": 532,
+          "stars_today": 177,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 5349,
+            "repo_age_days": 192,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 43,
+            "pr_count": 1140,
+            "star_fork_ratio": 11.41
+          },
+          "trending_days": 1,
+          "first_seen": "2027-01-02T00:00:00.000Z"
+        },
+        {
+          "id": "t8y2/motty",
+          "name": "motty",
+          "owner": "t8y2",
+          "url": "https://github.com/t8y2/motty",
+          "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+          "ai_summary": "motty 是一个面向 AI 场景的开源项目，使用 Go 开发。",
+          "language": "Go",
+          "stars": 7110,
+          "forks": 644,
+          "stars_today": 124,
+          "stars_this_week": 0,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 2167,
+            "repo_age_days": 71,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 696,
+            "pr_count": 1657,
+            "star_fork_ratio": 11.04
+          },
+          "trending_days": 1,
+          "first_seen": "2027-01-02T00:00:00.000Z"
+        },
+        {
+          "id": "BitterSecurity/Decepticon",
+          "name": "Decepticon",
+          "owner": "BitterSecurity",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "ai_summary": "Decepticon 是一个面向 Skills / Agent 场景的开源项目，使用 Python 开发。",
+          "language": "Python",
+          "stars": 34530,
+          "forks": 6106,
+          "stars_today": 0,
+          "stars_this_week": 9949,
+          "category": "hot",
+          "tags": [
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 600,
+            "repo_age_days": 574,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 59,
+            "pr_count": 2142,
+            "star_fork_ratio": 5.66
+          },
+          "trending_days": 5,
+          "first_seen": "2026-12-29T00:00:00.000Z"
+        },
+        {
+          "id": "0x0funky/agent-sprite-forge",
+          "name": "agent-sprite-forge",
+          "owner": "0x0funky",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+          "ai_summary": "agent-sprite-forge 是一个面向 AI / Skills / Agent 场景的开源项目，使用 Pyt…",
+          "language": "Python",
+          "stars": 16852,
+          "forks": 1362,
+          "stars_today": 0,
+          "stars_this_week": 9273,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 1172,
+            "repo_age_days": 253,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 7,
+            "pr_count": 79,
+            "star_fork_ratio": 12.37
+          },
+          "trending_days": 8,
+          "first_seen": "2026-12-26T00:00:00.000Z"
+        },
+        {
+          "id": "Panniantong/Agent-Reach",
+          "name": "Agent-Reach",
+          "owner": "Panniantong",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+          "ai_summary": "Agent-Reach 是一个面向 AI / Skills / Agent 场景的开源项目，使用 Python 开发。",
+          "language": "Python",
+          "stars": 132357,
+          "forks": 11884,
+          "stars_today": 0,
+          "stars_this_week": 8655,
+          "category": "hot",
+          "tags": [
+            "AI",
+            "Skills",
+            "Agent"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 2250,
+            "repo_age_days": 312,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 343,
+            "pr_count": 845,
+            "star_fork_ratio": 11.14
+          },
+          "trending_days": 2,
+          "first_seen": "2027-01-01T00:00:00.000Z"
+        },
+        {
+          "id": "Thysrael/Horizon",
+          "name": "Horizon",
+          "owner": "Thysrael",
+          "url": "https://github.com/Thysrael/Horizon",
+          "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+          "ai_summary": "📡 Your personal AI news radar. Less noise, more signal. | …",
+          "language": "Python",
+          "stars": 25357,
+          "forks": 3245,
+          "stars_today": 0,
+          "stars_this_week": 7767,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 90,
+          "security_details": {
+            "author_age_days": 2275,
+            "repo_age_days": 315,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 8,
+            "pr_count": 424,
+            "star_fork_ratio": 7.81
+          },
+          "trending_days": 7,
+          "first_seen": "2026-12-27T00:00:00.000Z"
+        },
+        {
+          "id": "kalil0321/reverse-api-engineer",
+          "name": "reverse-api-engineer",
+          "owner": "kalil0321",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "ai_summary": "reverse-api-engineer 是一个面向 AI 场景的开源项目，使用 Python 开发。",
+          "language": "Python",
+          "stars": 18605,
+          "forks": 1706,
+          "stars_today": 0,
+          "stars_this_week": 7012,
+          "category": "hot",
+          "tags": [
+            "AI"
+          ],
+          "security_score": 100,
+          "security_details": {
+            "author_age_days": 1905,
+            "repo_age_days": 374,
+            "has_license": true,
+            "has_readme": true,
+            "issue_count": 22,
+            "pr_count": 319,
+            "star_fork_ratio": 10.91
+          },
+          "trending_days": 2,
+          "first_seen": "2027-01-01T00:00:00.000Z"
+        }
+      ],
+      "stats": {
+        "total": 15,
+        "hot": 15,
+        "gem": 0,
+        "by_tag": {
+          "AI": 12,
+          "Skills": 9,
+          "Agent": 9
+        }
+      }
     }
   ]
 }
